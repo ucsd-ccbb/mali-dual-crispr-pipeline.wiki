@@ -18,7 +18,7 @@ After the header line comes one row for each construct in the library. Each colu
 * `target_a_id`: the identifier for the probe's target, usually a gene symbol (e.g., `SMARCA4`, `BRD4`, `SETD2`, `NonTargetingControlGuideForHuman0412`, etc.)
 * `probe_a_id`: the identifier for a specific probe, e.g., `SMARCA4_chr19_11094819`, `BRD4_chr19_15376361`, NonTargetingControlGuideForHuman0352`, `SETD2_chr3_47142972`, etc.)
 * `probe_a_seq`: the DNA-alphabet sequence of the gRNA of probe A, e.g. `TTCAGGGGAAGTATTACAAA`, `AAActgcaTAGCAAGTTgA`, etc.  Sequences may include only canonical DNA bases (A, C, G, and T).  While both upper and lower-case letters may be included, the sequence will be converted to all upper-case before use in the pipeline.
-* 
+
 The specifications for target\_b\_id, probe\_b\_id, and probe\_b\_seq mirror those of target\_a\_id, probe\_a\_id, and probe\_a\_seq given above.
 
 Note that construct ids must be unique, and therefore should occur only once in a library file. Probe ids must also be unique to their sequences and vice versa, meaning that although a given probe id-sequence pair may (and usually will) occur multiple times in a file, a given probe id must never be paired with more than one sequence in the same file, or a given sequence paired with more than one probe id.
