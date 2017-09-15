@@ -49,7 +49,7 @@ The software is compatible with use on Amazon Web Services (AWS), which can be u
 
 	* You may find it desirable to zip the results directory before transferring it; if so, follow the directions below, running the command `zip -r results_dir_name.zip results_dir_name/` where `results_dir_name` is replaced everywhere with the name identified in the last step
 
-9. When you are finished working with the software, exit the instance with these commands
+9. When you are finished working with the software, exit the screen software and the ssh session into the instance with these commands
 
     	exit
 
