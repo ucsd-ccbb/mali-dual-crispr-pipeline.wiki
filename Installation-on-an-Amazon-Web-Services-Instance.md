@@ -28,7 +28,7 @@ The software is compatible with use on Amazon Web Services (AWS), which can be u
 
 6. Select and configure a method by which to transfer data onto and off of your AWS instance
 
-	* The usual choices are either SFTP or S3; if you don't know what S3 is, choose SFTP :)
+	* The usual choices are either SFTP or S3; if you don't know what S3 is, choose SFTP
 	* SFTP: configure one of the many available tools on your local machine that will allow you to connect to your AWS instance (which already has sftp installed)
 		* Windows local machine: for example, [Connect to Amazon EC2 file directory using Filezilla and SFTP](https://www.youtube.com/watch?v=e9BDvg42-JI)
 		* Mac OSX local machine: for example, [Connect to Amazon EC2 file directory using Cyberduck and SFTP](https://www.youtube.com/watch?v=hd4oL3WIPVM&feature=youtu.be)
